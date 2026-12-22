@@ -80,7 +80,9 @@ se a sua versão for diferente, ele avisa e tenta assim mesmo, e se não der cer
 3. Abra o `Instalar a Tradução.exe`. Ele acha o jogo da Steam sozinho; se não achar, mostre a pasta do jogo
    (na Steam: botão direito no jogo → *Gerenciar* → *Explorar arquivos locais*).
 4. Clique em **Instalar a tradução** e espere a mensagem de que terminou.
-5. Abra o jogo normalmente. A tradução aparece no lugar do inglês.
+5. Na Steam, deixe o idioma do jogo em **Inglês** (botão direito no jogo → *Propriedades* → *Idioma*): a tradução aparece
+   no lugar do inglês.
+6. Abra o jogo normalmente.
 
 - **Para voltar ao inglês**, abra o mesmo programa e clique em **Voltar ao original**.
 - **Para atualizar**, use o instalador da versão nova: ele troca a tradução antiga pela nova.
@@ -105,6 +107,7 @@ se a sua versão for diferente, ele avisa e tenta assim mesmo, e se não der cer
 | O programa diz "Descompacte a pasta inteira antes de abrir" | Ele foi aberto de dentro do zip. Descompacte e abra de novo. |
 | O programa não acha o jogo | O jogo está numa biblioteca da Steam fora do lugar padrão. Mostre a pasta do jogo. |
 | O programa diz que o jogo está aberto | Feche o jogo e tente de novo. |
+| O jogo aparece em francês, alemão ou chinês | O idioma do jogo na Steam não está em Inglês. Troque em *Propriedades* → *Idioma*. |
 | Continua tudo em inglês | A instalação não terminou. Abra o programa de novo: ele diz o que falta. |
 | Algo em inglês depois de uma atualização do jogo | A Steam pode ter trocado arquivos. Abra o programa e instale de novo; se continuar, abra uma issue. |
 | Travamento ou tela preta | Volte ao original pelo programa e abra uma issue informando onde aconteceu. |
