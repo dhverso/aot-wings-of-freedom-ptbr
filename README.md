@@ -86,8 +86,9 @@ se a sua versão for diferente, ele avisa e tenta assim mesmo, e se não der cer
 - **Para atualizar**, use o instalador da versão nova: ele troca a tradução antiga pela nova.
 - A tradução **não mexe no `AoT.exe`**: só troca os textos, imagens e vídeos que foram traduzidos.
 - Saves do jogo em inglês funcionam normalmente.
-- **Linux e Steam Deck:** abra o `instalar-linux`. Ainda não foi testado num aparelho de verdade, e os vídeos ficam em
-  inglês, porque podem não aparecer. Testou? Conte para a gente numa [issue](../../issues).
+- **Linux e Steam Deck:** abra o `instalar-linux`. Ainda não foi testado num aparelho de verdade. Os vídeos vêm desligados,
+  porque em português podem não aparecer; para testar, clique em **Instalar mesmo assim** na linha dos vídeos. Se não
+  aparecerem, abra o programa de novo e clique em **Deixar em inglês**. Testou? Conte para a gente numa [issue](../../issues).
 
 ## 🔒 Segurança
 
