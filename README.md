@@ -123,7 +123,6 @@ ou a missão e, se puder, mande um print. Toda correção de português também 
 
 - **Tradução, revisão e ferramentas:** [DHverso](https://github.com/dhverso).
 - **Acompanhe o DHverso:** [site](https://dhverso.com.br), [YouTube](https://www.youtube.com/@dhversobr) e [X](https://x.com/dhverso).
-- **Instalador:** a janela é feita com o [Slint](https://slint.dev).
 
 **Como foi feita:** a tradução usou ferramentas de IA. Todo o texto foi traduzido a partir do inglês com o contexto da
 história e o jeito de falar de cada personagem, revisado e testado no jogo. Se achar uma frase estranha, abra uma
