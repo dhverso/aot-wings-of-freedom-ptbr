@@ -1,4 +1,4 @@
-![A.O.T. Wings of Freedom — Tradução PT-BR](imagens/banner.png)
+![A.O.T. Wings of Freedom — Tradução PT-BR](imagens/banner_v2.png)
 
 # ⚔️ A.O.T. Wings of Freedom (PC) — Tradução PT-BR
 
@@ -30,9 +30,8 @@ itens, equipamentos, galeria, legendas das cenas, os textos desenhados na tela e
 
 ## 📥 Download
 
-**[⬇️ Baixar a tradução](../../releases/latest)** (página da versão mais recente). Dentro do zip vêm o programa
-`Instalar a Tradução.exe`, a versão dele para Linux (`instalar-linux`), a pasta `data` com a tradução e um guia `LEIA-ME.txt`. Como instalar: veja
-**💾 Instalação** abaixo.
+**[⬇️ Baixar a tradução](../../releases/latest)** (página da versão mais recente). É um zip só, com o instalador para Windows, o
+instalador para Linux e Steam Deck e um guia `LEIA-ME.txt`. O passo a passo está em **💾 Instalação**, abaixo.
 
 ## 🎮 O que foi traduzido
 
@@ -70,49 +69,63 @@ São mais de 38 mil textos.
 Você precisa da sua **própria cópia** do **Attack on Titan / A.O.T. Wings of Freedom** para **PC (Steam)**. **Este
 projeto não distribui o jogo.**
 
-A tradução foi testada na versão da Steam de **build 1361480**, em 21/12/2026. O instalador confere os arquivos do jogo antes de mexer:
-se a sua versão for diferente, ele avisa e tenta assim mesmo, e se não der certo devolve tudo como estava.
+- Pelo menos **1 GB livre** no disco do jogo. Depois de instalar, ficam lá uns 220 MB com a cópia dos originais.
+
+Feita e testada no Windows, na compilação **1361480** da Steam, em dezembro de 2026. No Linux, o instalador foi testado numa cópia de teste; no Steam Deck,
+**ainda não foi testado**.
 
 ## 💾 Instalação
 
-1. **Feche o jogo.**
-2. Descompacte o zip **inteiro** numa pasta qualquer (não abra o programa de dentro do zip).
-3. Abra o `Instalar a Tradução.exe`. Ele acha o jogo da Steam sozinho; se não achar, mostre a pasta do jogo
-   (na Steam: botão direito no jogo → *Gerenciar* → *Explorar arquivos locais*).
-4. Clique em **Instalar a tradução** e espere a mensagem de que terminou.
-5. Na Steam, deixe o idioma do jogo em **Inglês** (botão direito no jogo → *Propriedades* → *Idioma*): a tradução aparece
-   no lugar do inglês.
-6. Abra o jogo normalmente.
+**🖥️ Windows**
 
-- **Para voltar ao inglês**, abra o mesmo programa e clique em **Voltar ao original**.
-- **Para atualizar**, use o instalador da versão nova: ele troca a tradução antiga pela nova.
-- A tradução **não mexe no `AoT.exe`**: só troca os textos, imagens e vídeos que foram traduzidos.
-- Saves do jogo em inglês funcionam normalmente.
-- **Linux e Steam Deck:** abra o `instalar-linux`. Os vídeos vêm desligados, porque em português podem não aparecer; para
-  instalar, clique em **Instalar mesmo assim** na linha dos vídeos. Se não aparecerem, abra o programa de novo e clique em
-  **Deixar em inglês**.
+1. **Feche o jogo.**
+2. Baixe o zip e extraia **tudo** numa pasta sua, nunca dentro da pasta do jogo.
+3. Abra o `Instalar (Windows)`. O Windows pode mostrar "O Windows protegeu o computador": clique em **Mais informações** e
+   em **Executar assim mesmo**.
+4. O instalador procura o jogo da Steam sozinho. Se não achar, ele abre uma janela para você escolher a pasta: na Steam, botão
+   direito no jogo → *Gerenciar* → *Explorar arquivos locais* mostra onde ela fica.
+5. Escolha **1** e espere a mensagem "Tradução instalada!".
+6. **Deixe o idioma do jogo em Inglês** (na Steam, botão direito no jogo → *Propriedades* → *Idioma*): a tradução entra no lugar do
+   inglês. As vozes não mudam.
+
+**🐧 Linux e Steam Deck**
+
+1. No Deck, aperte o botão Steam, vá em *Energia* e em *Mudar para a área de trabalho*.
+2. Baixe o zip e extraia tudo numa pasta sua, fora da pasta do jogo.
+3. Abra o `instalar (Linux).sh` com dois toques e escolha *Executar*. Se nada abrir: botão direito no arquivo →
+   *Propriedades* → *Permissões* → marque *É executável*.
+4. Se o jogo não for achado, escolha a pasta dele na janela.
+
+**Já tem a versão 1.0 ou a 1.0.1?** É só abrir o instalador novo e escolher **1**. Ele aproveita a cópia dos originais que a versão antiga
+guardou.
+
+**Para voltar ao original**, abra o instalador de novo e escolha **2**.
+
+- **Linux e Steam Deck:** os vídeos em português entram junto e ainda não foram testados lá. Se algum não aparecer, conte para a gente
+  numa issue.
 
 ## 🔒 Segurança
 
 - Baixe a tradução **só pela página de [Releases](../../releases) deste repositório**.
-- O instalador **não usa a internet** e não coleta nenhum dado seu. Ele só mexe nos arquivos do jogo que a tradução
-  troca e guarda o que precisa para voltar ao original.
-- Alguns antivírus desconfiam de qualquer programa novo e sem assinatura. Se isso acontecer, confira se o zip veio desta
-  página.
+- O instalador **não usa a internet** e não coleta nada. Ele confere o seu jogo e guarda uma cópia do que vai trocar.
+- Ele é um **script**: dá para abrir os arquivos da pasta `ferramentas` e ler tudo o que ele faz.
+- A tradução **não mexe no `AoT.exe`**: só troca arquivos de dados.
+- Faça backup dos seus saves antes de instalar.
 
 ## ❓ Não funcionou?
 
 | Sintoma | Causa provável |
 |---|---|
-| O programa diz "Descompacte a pasta inteira antes de abrir" | Ele foi aberto de dentro do zip. Descompacte e abra de novo. |
-| O programa não acha o jogo | O jogo está numa biblioteca da Steam fora do lugar padrão. Mostre a pasta do jogo. |
-| O programa diz que o jogo está aberto | Feche o jogo e tente de novo. |
-| O jogo aparece em francês, alemão ou chinês | O idioma do jogo na Steam não está em Inglês. Troque em *Propriedades* → *Idioma*. |
-| Continua tudo em inglês | A instalação não terminou. Abra o programa de novo: ele diz o que falta. |
-| Algo em inglês depois de uma atualização do jogo | A Steam pode ter trocado arquivos. Abra o programa e instale de novo; se continuar, abra uma issue. |
-| Travamento ou tela preta | Volte ao original pelo programa e abra uma issue informando onde aconteceu. |
+| O instalador não acha o jogo | O jogo está fora do lugar padrão. Escolha a pasta dele na janela que abrir. |
+| O instalador diz que o jogo tem um mod ou foi atualizado | A tradução entra inteira ou não entra. Confira os arquivos do jogo pela Steam (veja abaixo) e tente de novo. |
+| O jogo continua em inglês | A Steam conferiu ou atualizou os arquivos e tirou a tradução, ou a instalação não terminou. Instale de novo. |
+| O jogo aparece em outro idioma | O idioma do jogo na Steam não está em Inglês. |
+| Travamento ou tela preta | Abra uma issue dizendo onde aconteceu. Dá para voltar ao original pelo instalador. |
 
-Se o programa não conseguir instalar, ele devolve o jogo como estava e mostra o texto pronto para abrir uma issue.
+**Conferir os arquivos do jogo:** na Steam, botão direito no jogo → *Propriedades* → *Arquivos instalados* → *Verificar
+integridade dos arquivos*.
+
+Se a instalação parar no meio, abra o instalador de novo: ele continua de onde parou, e a opção 2 volta ao original.
 
 ## 🐞 Achou um erro?
 
@@ -123,6 +136,7 @@ ou a missão e, se puder, mande um print. Toda correção de português também 
 
 - **Tradução, revisão e ferramentas:** [DHverso](https://github.com/dhverso).
 - **Acompanhe o DHverso:** [site](https://dhverso.com.br), [YouTube](https://www.youtube.com/@dhversobr) e [X](https://x.com/dhverso).
+- **Instalador:** usa o [xdelta3](https://github.com/jmacd/xdelta-gpl), de Joshua MacDonald (GPL 2).
 
 **Como foi feita:** a tradução usou ferramentas de IA. Todo o texto foi traduzido a partir do inglês com o contexto da
 história e o jeito de falar de cada personagem, revisado e testado no jogo. Se achar uma frase estranha, abra uma
