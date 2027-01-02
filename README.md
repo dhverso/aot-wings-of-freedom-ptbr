@@ -71,8 +71,7 @@ projeto não distribui o jogo.**
 
 - Pelo menos **1 GB livre** no disco do jogo. Depois de instalar, ficam lá uns 220 MB com a cópia dos originais.
 
-Feita e testada no Windows, na compilação **1361480** da Steam, em dezembro de 2026. No Linux, o instalador foi testado numa cópia de teste; no Steam Deck,
-**ainda não foi testado**.
+Feita e testada no Windows, na compilação **1361480** da Steam, em dezembro de 2026. No Linux, o instalador foi testado numa cópia de teste.
 
 ## 💾 Instalação
 
@@ -101,7 +100,7 @@ guardou.
 
 **Para voltar ao original**, abra o instalador de novo e escolha **2**.
 
-- **Linux e Steam Deck:** os vídeos em português entram junto e ainda não foram testados lá. Se algum não aparecer, conte para a gente
+- **Linux e Steam Deck:** os vídeos em português entram junto. Se algum não aparecer, conte para a gente
   numa issue.
 
 ## 🔒 Segurança
