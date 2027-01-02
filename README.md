@@ -12,7 +12,7 @@ Tradução de fã do **Attack on Titan / A.O.T. Wings of Freedom** (PC, Steam).
 **Tradução completa para o português do Brasil**: menus, história, diálogos, conversas do acampamento, missões, pedidos,
 itens, equipamentos, galeria, legendas das cenas, os textos desenhados na tela e os vídeos com letra estão em português.
 
-*Feita por fãs, para fãs. Gratuita, sem fins lucrativos e sem nenhuma ligação com a KOEI TECMO GAMES ou a Kodansha
+*Feita por fãs, para fãs. Sem fins lucrativos e sem nenhuma ligação com a KOEI TECMO GAMES ou a Kodansha
 (veja o aviso legal no fim desta página).*
 
 > ✅ O jogo inteiro está traduzido, com o conteúdo extra (DLC). Se achar algum problema, abra uma [issue](../../issues).
@@ -143,7 +143,7 @@ história e o jeito de falar de cada personagem, revisado e testado no jogo. Se 
 
 ## ⚖️ Aviso legal e uso
 
-- Esta é uma **tradução feita por fãs, para fãs**, **gratuita** e **sem fins lucrativos**.
+- Esta é uma **tradução feita por fãs, para fãs** e **sem fins lucrativos**.
 - **Não temos nenhuma ligação** com a KOEI TECMO GAMES, a Kodansha ou qualquer outra empresa envolvida no jogo. O projeto
   não é oficial, nem aprovado ou apoiado por elas.
 - *Attack on Titan* / *A.O.T. Wings of Freedom* e todos os nomes, marcas e personagens pertencem aos seus donos
